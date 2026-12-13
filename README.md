@@ -29,11 +29,12 @@
 
 **Highlights**
 - **AI の弱点をアプリ側で補う設計**：LLM は音の数（モーラ数）を数えるのが苦手です。そこで Rails 側で「ひらがなに直して音数を数える → 各句 ±1 音以内かを検証 → 不合格なら自動でリトライ（最大3回）」という仕組みを入れ、五・七・五・七・七の形を担保しました
+- **対戦の公平性を DB で担保**：かるたモード「絶望百人一首」（CPU 戦・2人対戦）で、2人が同時に札を取ったときの競合を行ロックで制御し、先に取った人だけが得点になるようにしました
 - **動的 OGP 画像の生成**：ImageMagick / MiniMagick で、投稿した短歌ごとに SNS 用のシェア画像を生成しています
 - **同調バッジ**：同じ型のエラーを詠んだユーザーを可視化し、「自分だけじゃない」と感じられるようにしました
 - **世界観のある UI**：ダークな和風デザインに縦書きの短冊表示を合わせています。Hotwire（Turbo）で、ページを再読み込みしない SPA 風の操作感にしました。ほかにも「クソコードのお焚き上げ」やおみくじなど、遊べる機能があります
-- - **対戦の公平性を DB で担保**：かるたモード「絶望百人一首」（CPU 戦・2人対戦）で、2人が同時に札を取ったときの競合を行ロックで制御し、先に取った人だけが得点になるようにしました
 - **開発基盤**：Docker（docker compose）で開発環境を作り、GitHub Actions で RuboCop と Brakeman を自動で実行しています
+
 - RUNTEQ 内のピッチコンテスト「BATTLE OF RUNTEQ Vol.7」で**ファイナリスト**に選ばれ、本戦で発表しました
 
 
@@ -41,17 +42,17 @@
 
 **Tech:** Ruby 3.3 / Rails 8.1 / Hotwire (Turbo) / OpenAI API / ImageMagick・MiniMagick / Docker / GitHub Actions / Render
 
-🌐 App: https://despair-tanka.onrender.com/
-💻 Repo: https://github.com/mmsbox/zetsubou_tanka
+🌐 App: https://despair-tanka.onrender.com/<br>
+💻 Repo: https://github.com/mmsbox/zetsubou_tanka<br>
 📝 開発記: [エラーログが風流な短歌になる「絶望えらぁ短歌」開発してみた（Qiita）](https://qiita.com/mmsbox/items/12e2b7e06468e1c0a98f)
 
 ## Other Works
 
 | Work | Description | Tech | Links |
 | :-- | :-- | :-- | :-- |
-| 🦩 Animal☆Sight | 実写の動物たちを攻略する、シュールな乙女ゲーム。全3ルートで、エンディングのスチルは自分で描きました。RUNTEQ祭に出展 | Rails / Render / Neon | [App](TODO) ・ [Repo](https://github.com/mmsbox/animal_otome) |
-| 📝 ひとめ日報 | 部下の日報を「要約」と「要確認の印」でひと目で把握できる、上司のための日報管理アプリ。企業 × RUNTEQ の合同ハッカソン（3人チーム・約2週間）で開発し、**5チーム中2位**。PM と画面デザインを担当 | Rails 7.2 / PostgreSQL / Devise / Render | [Repo](https://github.com/koN-dot-coder/nippou-kanri) |
-| 💪 全力で励ますボタン | 押すとひたすら全力で励ましてくれる、息抜きのアプリ | HTML / CSS / JS | [App](https://mmsbox.github.io/oogesa-hagemashi/) ・ [Repo](https://github.com/mmsbox/oogesa-hagemashi) |
+|  🦩&nbsp;Animal☆Sight | 実写の動物たちを攻略する、シュールな乙女ゲーム。全3ルートで、エンディングのスチルは自分で描きました。RUNTEQ祭に出展 | Rails / Render / Neon | [App](TODO) ・ [Repo](https://github.com/mmsbox/animal_otome) |
+|📝&nbsp;ひとめ日報 | 部下の日報を「要約」と「要確認の印」でひと目で把握できる、上司のための日報管理アプリ。企業 × RUNTEQ の合同ハッカソン（3人チーム・約2週間）で開発し、**5チーム中2位**。PM と画面デザインを担当 | Rails 7.2 / PostgreSQL / Devise / Render | [Repo](https://github.com/koN-dot-coder/nippou-kanri) |
+| 💪&nbsp;全力で励ますボタン | 押すとひたすら全力で励ましてくれる、息抜きのアプリ | HTML / CSS / JS | [App](https://mmsbox.github.io/oogesa-hagemashi/) ・ [Repo](https://github.com/mmsbox/oogesa-hagemashi) |
 
 ## Activities
 
