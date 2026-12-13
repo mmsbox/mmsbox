@@ -10,7 +10,6 @@
 - 独学の孤独を抜け出して「仲間と一緒に走りたい」と思い、2026年からプログラミングスクール RUNTEQ（83期）で Ruby on Rails を中心に Web 開発を学習中
 - Ruby on Rails を中心に、企画・UI デザイン・実装・Docker での環境構築・CI・デプロイまで一人で一通り手がけて個人開発
 - 「人とつながりながら成長して、自分なりの Give で循環させる」が軸。受講生向けの LT 会や懇親会を企画・運営しています
-- 現在、Web エンジニアとして就職活動中
 
 <a href="https://x.com/moo_v_zz"><img src="https://img.shields.io/badge/X-@moo__v__zz-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 <a href="https://note.com/YOUR_NOTE_ID"><img src="https://img.shields.io/badge/note-もー-41C9B4?style=for-the-badge&logo=note&logoColor=white" /></a>
