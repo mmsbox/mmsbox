@@ -32,8 +32,10 @@
 - **動的 OGP 画像の生成**：ImageMagick / MiniMagick で、投稿した短歌ごとに SNS 用のシェア画像を生成しています
 - **同調バッジ**：同じ型のエラーを詠んだユーザーを可視化し、「自分だけじゃない」と感じられるようにしました
 - **世界観のある UI**：ダークな和風デザインに縦書きの短冊表示を合わせています。Hotwire（Turbo）で、ページを再読み込みしない SPA 風の操作感にしました。ほかにも「クソコードのお焚き上げ」やおみくじなど、遊べる機能があります
+- - **対戦の公平性を DB で担保**：かるたモード「絶望百人一首」（CPU 戦・2人対戦）で、2人が同時に札を取ったときの競合を行ロックで制御し、先に取った人だけが得点になるようにしました
 - **開発基盤**：Docker（docker compose）で開発環境を作り、GitHub Actions で RuboCop と Brakeman を自動で実行しています
 - RUNTEQ 内のピッチコンテスト「BATTLE OF RUNTEQ Vol.7」で**ファイナリスト**に選ばれ、本戦で発表しました
+
 
 <img src="https://skillicons.dev/icons?i=ruby,rails,docker,githubactions&theme=light" alt="Ruby, Rails, Docker, GitHub Actions" />
 
