@@ -72,6 +72,12 @@
 
 <sub>ほかにも：Hotwire / RSpec / Render / Neon</sub>
 
+## Stats
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=mmsbox&background=FFF8F1&border=E4DBFF&stroke=E4DBFF&ring=B08AE0&fire=F0577E&currStreakNum=3B3355&sideNums=3B3355&currStreakLabel=7A5FC4&sideLabels=3B3355&dates=9A8FB0&border_radius=16&locale=ja" alt="GitHub Streak" />
+</div>
+
 <details>
 <summary>🐾 My Farm</summary>
 <br />
