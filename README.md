@@ -12,8 +12,8 @@
 - 「人とつながりながら成長して、自分なりの Give で循環させる」が軸。受講生向けの LT 会や懇親会を企画・運営しています
 
 <a href="https://x.com/moo_v_zz"><img src="https://img.shields.io/badge/X-@moo__v__zz-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="https://note.com/YOUR_NOTE_ID"><img src="https://img.shields.io/badge/note-もー-41C9B4?style=for-the-badge&logo=note&logoColor=white" /></a>
-<a href="[https://qiita.com/YOUR_QIITA_ID](https://qiita.com/mmsbox)"><img src="https://img.shields.io/badge/Qiita-articles-55C500?style=for-the-badge&logo=qiita&logoColor=white" /></a>
+<a href="https://note.com/moo_zzz"><img src="https://img.shields.io/badge/note-もー-41C9B4?style=for-the-badge&logo=note&logoColor=white" /></a>
+<a href="https://qiita.com/mmsbox"><img src="https://img.shields.io/badge/Qiita-articles-55C500?style=for-the-badge&logo=qiita&logoColor=white" /></a>
 
 ## Main Project
 
