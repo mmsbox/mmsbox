@@ -48,7 +48,7 @@
 | Work | Description | Tech | Links |
 | :-- | :-- | :-- | :-- |
 | 🦩 Animal☆Sight | 実写の動物たちを攻略する、シュールな乙女ゲーム。全3ルートで、エンディングのスチルは自分で描きました。RUNTEQ祭に出展 | Rails / Render / Neon | [App](TODO) ・ [Repo](https://github.com/mmsbox/animal_otome) |
-| 📝 ひとめ日報 | チームで開発した日報アプリ。フロントエンドと進行管理を担当 | Rails | [Repo](TODO) |
+| 📝 ひとめ日報 | 部下の日報を「要約」と「要確認の印」でひと目で把握できる、上司のための日報管理アプリ。企業 × RUNTEQ の合同ハッカソン（3人チーム・約2週間）で開発し、**5チーム中2位**。PM と画面デザインを担当 | Rails 7.2 / PostgreSQL / Devise / Render | [Repo](https://github.com/koN-dot-coder/nippou-kanri) |
 | 💪 全力で励ますボタン | 押すとひたすら全力で励ましてくれる、息抜きのアプリ | HTML / CSS / JS | [App](https://mmsbox.github.io/oogesa-hagemashi/) ・ [Repo](https://github.com/mmsbox/oogesa-hagemashi) |
 
 ## Activities
@@ -57,7 +57,7 @@
 - 🌟 スクール内の推薦数ランキングで **2026年11月 1位**（LT 会・懇親会の主催や、ハッカソンへの参加が推薦の理由）
 - 🎤 受講生向けの「ゆるゆるゆーるゆるな LT 会」を主催（2026年9月に毎週開催、11月に再開）
 - 🍵 期をまたいで交流する懇親会「いきなり自己紹介懇親会！？」を企画・開催
-- 🤝 企業 × RUNTEQ の合同ハッカソンに参加
+- 🥈 企業 × RUNTEQ の合同ハッカソンで **5チーム中2位**（『ひとめ日報』で PM・画面デザインを担当）
 - ✍️ RUNTEQ Advent Calendar 2026 に参加。エラーの原因と解決策は Qiita に、学習の振り返りは note に毎月まとめています
 
 ## Tech Stack
