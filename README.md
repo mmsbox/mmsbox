@@ -41,6 +41,7 @@
 
 🌐 App: https://despair-tanka.onrender.com/
 💻 Repo: https://github.com/mmsbox/zetsubou_tanka
+📝 開発記: [エラーログが風流な短歌になる「絶望えらぁ短歌」開発してみた（Qiita）](https://qiita.com/mmsbox/items/12e2b7e06468e1c0a98f)
 
 ## Other Works
 
