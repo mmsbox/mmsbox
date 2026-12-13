@@ -21,8 +21,7 @@
 
 **エラーログを貼ると、AI がその絶望を五・七・五・七・七の短歌に詠みあげてくれる、エンジニアのための供養アプリ**
 
-<!-- TODO: スクショ or デモGIFを assets/zetsubou_tanka.png に置いてコメントを外す -->
-<!-- <img src="./assets/zetsubou_tanka.png" alt="絶望えらぁ短歌" width="720" /> -->
+<img src="./assets/zetsubou_tanka.gif" alt="絶望えらぁ短歌のデモ" width="720" />
 
 **Problem**　開発中に出会うエラーは、つらいのに一人で抱えこみがちです。そして解決すると、そのとき何に苦しんだのかもすぐに忘れてしまいます。
 
