@@ -6,15 +6,15 @@
 
 **デザインの目線で、使う人がクスッと笑えて手触りのいい Web アプリを作っています。**
 
-- Web デザインスクールでデザイン（Figma / Adobe）と HTML / CSS / JavaScript を学び、卒業後も独学で架空サイトやバナーを制作
+- Web デザインスクールでデザイン（Figma / Illustrator / Photoshop）と HTML / CSS / JavaScript を学び、卒業後も独学で架空サイトやバナーを制作
 - 独学の孤独を抜け出して「仲間と一緒に走りたい」と思い、2026年からプログラミングスクール RUNTEQ（83期）で Ruby on Rails を中心に Web 開発を学習中
 - Ruby on Rails を中心に、企画・UI デザイン・実装・Docker での環境構築・CI・デプロイまで一人で一通り手がけて個人開発
 - 「人とつながりながら成長して、自分なりの Give で循環させる」が軸。受講生向けの LT 会や懇親会を企画・運営しています
 - 現在、Web エンジニアとして就職活動中
 
-<a href="https://x.com/moo_v_zz"><img src="https://img.shields.io/badge/X-@moo__v__zz-000000?style=flat-square&logo=x&logoColor=white" /></a>
-<a href="https://note.com/YOUR_NOTE_ID"><img src="https://img.shields.io/badge/note-もー-41C9B4?style=flat-square&logo=note&logoColor=white" /></a>
-<a href="https://qiita.com/YOUR_QIITA_ID"><img src="https://img.shields.io/badge/Qiita-articles-55C500?style=flat-square&logo=qiita&logoColor=white" /></a>
+<a href="https://x.com/moo_v_zz"><img src="https://img.shields.io/badge/X-@moo__v__zz-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="https://note.com/YOUR_NOTE_ID"><img src="https://img.shields.io/badge/note-もー-41C9B4?style=for-the-badge&logo=note&logoColor=white" /></a>
+<a href="https://qiita.com/YOUR_QIITA_ID"><img src="https://img.shields.io/badge/Qiita-articles-55C500?style=for-the-badge&logo=qiita&logoColor=white" /></a>
 
 ## Main Project
 
@@ -37,14 +37,9 @@
 - **開発基盤**：Docker（docker compose）で開発環境を作り、GitHub Actions で RuboCop と Brakeman を自動で実行しています
 - RUNTEQ 内のピッチコンテスト「BATTLE OF RUNTEQ Vol.7」で**ファイナリスト**に選ばれ、本戦で発表しました
 
-![Ruby](https://img.shields.io/badge/Ruby_3.3-CC342D?style=flat-square&logo=ruby&logoColor=white)
-![Rails](https://img.shields.io/badge/Rails_8.1-CC0000?style=flat-square&logo=rubyonrails&logoColor=white)
-![Hotwire](https://img.shields.io/badge/Hotwire-5CB85C?style=flat-square)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![ImageMagick](https://img.shields.io/badge/ImageMagick-6E4C9C?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+<img src="https://skillicons.dev/icons?i=ruby,rails,docker,githubactions&theme=light" alt="Ruby, Rails, Docker, GitHub Actions" />
+
+**Tech:** Ruby 3.3 / Rails 8.1 / Hotwire (Turbo) / OpenAI API / ImageMagick・MiniMagick / Docker / GitHub Actions / Render
 
 🌐 App: https://despair-tanka.onrender.com/
 💻 Repo: https://github.com/mmsbox/zetsubou_tanka
@@ -56,7 +51,6 @@
 | 🦩 Animal☆Sight | 実写の動物たちを攻略する、シュールな乙女ゲーム。全3ルートで、エンディングのスチルは自分で描きました。RUNTEQ祭に出展 | Rails / Render / Neon | [App](TODO) ・ [Repo](https://github.com/mmsbox/animal_otome) |
 | 📝 ひとめ日報 | チームで開発した日報アプリ。フロントエンドと進行管理を担当 | Rails | [Repo](TODO) |
 | 💪 全力で励ますボタン | 押すとひたすら全力で励ましてくれる、息抜きのアプリ | HTML / CSS / JS | [App](https://mmsbox.github.io/oogesa-hagemashi/) ・ [Repo](https://github.com/mmsbox/oogesa-hagemashi) |
-| ✅ react-task-app（開発中） | React の学習を兼ねたタスク管理アプリ。Feature-Based ＋ Container / Presentational の構成で開発 | React 19 / TypeScript / Vite / Docker | [Repo](TODO) |
 
 ## Activities
 
@@ -69,9 +63,14 @@
 
 ## Tech Stack
 
-| Backend | Frontend | Design | Infra / Tool |
-| :-- | :-- | :-- | :-- |
-| ![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) ![Rails](https://img.shields.io/badge/-Rails-CC0000?style=flat-square&logo=rubyonrails&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![RSpec](https://img.shields.io/badge/-RSpec-CC342D?style=flat-square&logo=ruby&logoColor=white) | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Hotwire](https://img.shields.io/badge/-Hotwire-5CB85C?style=flat-square) | ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Render](https://img.shields.io/badge/-Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| Category | Skills |
+| :-- | :-- |
+| **Backend** | <img src="https://skillicons.dev/icons?i=ruby,rails,postgres&theme=light" height="48" alt="Ruby, Rails, PostgreSQL" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=light" height="48" alt="HTML, CSS, JavaScript, TypeScript, React" /> |
+| **Design** | <img src="https://skillicons.dev/icons?i=figma,ai,ps&theme=light" height="48" alt="Figma, Illustrator, Photoshop" /> |
+| **Infra / Tool** | <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github&theme=light" height="48" alt="Docker, GitHub Actions, Git, GitHub" /> |
+
+<sub>ほかにも：Hotwire / RSpec / Render / Neon</sub>
 
 <details>
 <summary>🐾 My Farm</summary>
