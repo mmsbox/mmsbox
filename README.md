@@ -75,7 +75,7 @@
 ## 🍒 Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=mmsbox&background=135,FFE3EC,EDE4FF&hide_border=true&border_radius=24&stroke=F7C6D3&ring=F0577E&fire=F0577E&currStreakNum=3B3355&currStreakLabel=E0668E&sideNums=3B3355&sideLabels=7A5FC4&dates=9A8FB0&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=mmsbox&card_width=1200&card_height=220&background=135,FFE3EC,EDE4FF&hide_border=true&border_radius=24&stroke=F7C6D3&ring=F0577E&fire=F0577E&currStreakNum=3B3355&currStreakLabel=E0668E&sideNums=3B3355&sideLabels=7A5FC4&dates=9A8FB0&date_format=M%20j%5B%2C%20Y%5D" width="100%" alt="GitHub Streak" />
 </div>
 
 <details>
