@@ -1,53 +1,50 @@
-<div align="center">
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3pueWF1N2pweDFydXh6cmYxaWs2MWhxNGc0ODdrZzRqdG1vZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/k3R73L3uY79R7pMAtv/giphy.gif" width="160px"/>
+<!-- ヘッダー：Figmaで 1200×300 くらいの画像を作り assets/header.svg（or .png）に置く。デザイン出身の強みが一番伝わる場所 -->
 
-# 👾 GAME START ! 👾
+moo. - Web Engineer | Ruby on Rails
 
-### WELCOME TO GUTGUB'S PROFILE !!
+About Me
+<!-- TODO: 1行目は「自分が何を作る人か」を自分の言葉で -->
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpucDYyeGVxNm13dmI3dnFqcm1oNDExMmdzbjI5ZnRtZGZlMHhhdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/v1vS8I1D3xN6g/giphy.gif" width="40px"/>
+デザインの目線を持ったまま、手触りのいい Web アプリを作っています。
 
-<br/>
-<br/>
+Web デザインスクールでデザイン（Figma / Adobe）と HTML / CSS / JavaScript を学び、架空サイトやバナーを制作
+「仲間と一緒に走りたい」と思い、2026年からプログラミングスクール RUNTEQ（83期）で Ruby on Rails を中心に Web 開発を学習中
+チーム開発ではフロントエンドと進行管理を担当。受講生向けの LT 会・懇親会の企画運営もしています
+現在、Web エンジニアとして就職活動中
 
-![HTML5](https://img.shields.io/badge/HTML5-FFB86C?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-8BE9FD?style=for-the-badge&logo=css3&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-FF79C6?style=for-the-badge&logo=ruby&logoColor=white)
-![Rails](https://img.shields.io/badge/Rails-BD93F9?style=for-the-badge&logo=rubyonrails&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-50FA7B?style=for-the-badge&logo=docker&logoColor=282A36)
+X-@moo__v__zz-000000 note-もー-41C9B4 Qiita-articles-55C500
 
-<br/>
-<br/>
+Main Project
+<!-- TODO: いちばん見てほしい1作品（卒制ができたら差し替え）。ここが採用担当がいちばん読む場所 -->
+🥀 絶望えらぁ短歌
+<!-- 一文で「何をするアプリか」 -->
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXpudm9ocGF2cGhhZ3RxOTltYzVjcmZ1OHExMXprczFzeGRvMWdpbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/L3X9GvNVxjYBEm4JhU/giphy.gif" width="35px"/>
-</div>
+（ここに一文で説明）
 
-<br/>
+<!-- <img src="./assets/zetsubou_tanka.png" alt="絶望えらぁ短歌" width="720" /> -->
 
----
+Problem　誰の、どんな困りごと・モヤモヤを解決するのか
 
-### 🕹️ PLAYER STATUS
+Solution　それをどういう機能・体験で解決したのか
 
-```text
-+-------------------------------------------------+
-|  NAME     : moo.                                |
-|  CLASS    : RUNTEQ Apprentice Developer 🐣     |
-|  GUILD    : RUNTEQ 83rd Cohort 🛡️               |
-|  HP       : 100/100 ☕                          |
-|  MP       : 999/999 💡                          |
-+-------------------------------------------------+
-```
+Highlights
 
----
+技術的にこだわった点・工夫した設計（例：OGP画像生成をどう実装したか）
+つまずいて乗り越えた点
+デザイン面でこだわった点
 
-### 🐾 MY FARM
+画像を表示 画像を表示 画像を表示
 
-<div align="center">
-<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=mmsbox&utm_content=farm">
-  <img
-    src="https://render.gitanimals.org/farms/mmsbox"
-    width="600"
-    height="300"
-  />
-</a>
-</div>
+🌐 App: （公開URL） 💻 Repo: https://github.com/mmsbox/zetsubou_tanka
+
+Other Works
+<!-- TODO: リンク差し替え。公開していないものは行ごと削除 -->
+Work	Description	Tech	Links
+🐾 Animal☆Sight	RUNTEQ祭に出展した、動物の乙女ゲーム	Rails / Render / Neon	App ・ Repo
+📝 ひとめ日報	チーム開発の日報アプリ（フロントエンド・進行管理を担当）	Rails	Repo
+💪 全力で励ますボタン	押すと全力で励ましてくれる息抜きアプリ	HTML / CSS / JS	App ・ Repo
+Tech Stack
+Backend	Frontend	Design	Tool
+画像を表示 画像を表示 画像を表示	画像を表示 画像を表示 画像を表示	画像を表示	画像を表示 画像を表示 画像を表示
+<!-- 遊び心はいちばん下に一つだけ残す -->
+🐾 My Farm
